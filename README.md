@@ -34,13 +34,13 @@ text
 
 | Member Name       ID       | Primary Contributions                              |
 |--------------------------  |----------------------------------------------------|
-| Mahlet Tekle     1601955   | Project Lead, BI Dashboard (Power BI/Tableau) & Screenshots |
+| Mahlet Tekle     1601955   | Project Lead, PySpark ETL Script, Data Transformation|
 | Tedros Kassahun  1601650   | DuckDB Setup & Loading, View Creation             |
 | Wendesen Teshome 1501521   | Data Cleaning & Date Handling, Error Fixing       |
 | Bezawit Nigatu   1601999   | Third Data Source Integration & Joining           |
 | Haymanot Asrat   1601248   | Pipeline Testing & Optimization                   |
 | Lamesegn Adane   1601853   | Documentation (README) & GitHub Management        |
-| Hamza Endashaw   1601233   | PySpark ETL Script, Data Transformation     |
+| Hamza Endashaw   1601233   | BI Dashboard (Power BI/Tableau) & Screenshots    |
 
 ## How to Run the Pipeline
 
