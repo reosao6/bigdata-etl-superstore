@@ -1,7 +1,14 @@
 # Big Data ETL Pipeline Project - Superstore Sales Analysis
 
 ## Project Overview
-This project implements a complete **ETL (Extract, Transform, Load)** pipeline using PySpark for distributed processing and DuckDB as the analytical database for Superstore retail sales data.
+This project addresses the business problem of efficiently processing and analyzing large retail sales data from multiple sources. Retail datasets often contain missing values, inconsistent formats, and large transaction records that are difficult to manage using traditional processing methods.
+To solve this, the project implements a complete ETL (Extract, Transform, Load) pipeline using PySpark for distributed data processing and DuckDB for analytical storage and querying.
+The project uses three datasets:
+Superstore Sales Dataset (CSV) — Main dataset containing sales, profit, customer, and product information.
+Titanic Dataset (Parquet) — Used to demonstrate handling of Parquet file formats in big data processing.
+Region Priority Table — A custom PySpark table used for data enrichment and joins.
+The ETL pipeline performs data cleaning, date formatting, transformation, and dataset integration before loading the processed data into DuckDB. The final data is visualized in a Power BI dashboard to analyze sales trends, profit performance, and category-wise sales insights.
+The project demonstrates key big data engineering concepts such as distributed processing, multi-source integration, scalable ETL workflows, and business intelligence reporting.
 
 ## Architecture
 Source 1 (CSV) + Source 2 (Parquet) + Source 3 (Table)
